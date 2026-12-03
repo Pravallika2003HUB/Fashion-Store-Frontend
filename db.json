@@ -1,0 +1,261 @@
+{
+  "users": [
+    {
+      "name": "pravalli",
+      "email": "pravallia@gmail.com",
+      "password": "pravalli@123",
+      "role": "admin",
+      "id": "Ku47tKTWJ7E"
+    },
+    {
+      "name": "pavan",
+      "email": "pavan@gmail.com",
+      "password": "pavan@2003",
+      "role": "admin",
+      "id": "XNUdkVGTV6c"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Men's Casual Denim Jacket",
+      "brand": "Levi's",
+      "category": "Men's Clothing",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+      "description": "Stylish and comfortable denim jacket designed for everyday casual wear.",
+      "deliveryTime": "3-5 Days",
+      "warranty": "No Warranty",
+      "rating": 4.7,
+      "price": 2499,
+      "stock": 30,
+      "currency": "INR",
+      "highlight": "Premium Denim Quality",
+      "color": "Blue",
+      "features": [
+        "Premium Denim Fabric",
+        "Comfortable Fit",
+        "Button Closure",
+        "Multiple Pockets"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Women's Floral Summer Dress",
+      "brand": "Zara",
+      "category": "Women's Clothing",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446",
+      "description": "Elegant floral summer dress made with lightweight fabric, perfect for casual outings and special occasions.",
+      "deliveryTime": "2-4 Days",
+      "warranty": "No Warranty",
+      "rating": 4.8,
+      "price": 1899,
+      "stock": 45,
+      "currency": "INR",
+      "highlight": "Elegant Floral Design",
+      "color": "Pink",
+      "features": [
+        "Lightweight Fabric",
+        "Floral Print",
+        "Comfortable Fit",
+        "Breathable Material"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Women's Leather Handbag",
+      "brand": "H&M",
+      "category": "Accessories",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3",
+      "description": "Elegant everyday handbag with a spacious interior and stylish design.",
+      "deliveryTime": "2-3 Days",
+      "warranty": "6 Months",
+      "rating": 4.6,
+      "price": 1599,
+      "stock": 35,
+      "currency": "INR",
+      "highlight": "Elegant Design",
+      "color": "Brown",
+      "features": [
+        "Premium Finish",
+        "Spacious Interior",
+        "Adjustable Strap",
+        "Secure Zip Closure"
+      ]
+    },
+    {
+      "name": "Floral Summer Dress",
+      "brand": "Zara",
+      "category": "Women's Clothing",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk8DC-1uv7Ew5O1N4_CUhlIuBwPVLshyPalZJL2kq_XQ&s=10",
+      "description": "Elegant floral midi dress with a flattering fit, perfect for summer outings and casual occasions.",
+      "price": 1499,
+      "color": "Pink floral",
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "Cotton",
+      "stock": 25,
+      "rating": 4.5,
+      "highlight": "S, M, L, XL",
+      "id": "V0I2RC6iNbE"
+    },
+    {
+      "name": "Oversized Beige Blazer",
+      "brand": "H&M",
+      "category": "Women's Clothing",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZbdtWbenz0qDs87dFOt2Ki9rMfqg7uZt7pqpzRMWvtQ&s",
+      "description": "H&M offers oversized beige blazers in India made with polyester blends, typically priced around ₹2,430–₹2,999 depending on active promotions and sellers rather than a fixed ₹2,499 listing",
+      "price": 2499,
+      "color": "H&M",
+      "size": [
+        "S",
+        "L",
+        "M",
+        "XL"
+      ],
+      "material": "Polyeste",
+      "stock": 10,
+      "rating": 4.7,
+      "highlight": "very good fabric",
+      "id": "mgXRlbWsOp4"
+    },
+    {
+      "name": "Ribbed White Crop Top",
+      "brand": "H&M",
+      "category": "Women's Clothing",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6LW25hsh4AcxfYEh6X1P4kmQ95d8XiKmLBILTRapT-A&s=10",
+      "description": "An exact match for an H&M ribbed white cotton crop top at ₹699 across sizes XS–L is currently out of stock online on major listings, though similar H&M white ribbed and cotton tops are available around that price",
+      "price": 699,
+      "color": "White",
+      "size": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "material": "Cotton",
+      "stock": 15,
+      "rating": 4,
+      "highlight": " Typically features a close, fitted cut with ribbed texture that pairs easily with high-waisted jeans, skirts, or casual layers.",
+      "id": "0YqN1BqVXzk"
+    },
+    {
+      "name": "Classic Navy Polo T-Shirt",
+      "brand": "Puma",
+      "category": "Men's Clothing",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlwxHOV7-g7pd6Tq_vNskYUdiFRDUn6hN1gtjsFXNpNA&s",
+      "description": "Several Puma navy blue cotton polo t-shirts are available around ₹875–₹1,299 across Indian online stores, with classic navy and cotton options in sizes S, M, L, and XL.",
+      "price": 999,
+      "color": "Navy Blue",
+      "size": [
+        "· S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "Cotton",
+      "stock": 17,
+      "rating": 4.1,
+      "highlight": "",
+      "id": "1VQ0VlSfw1Q"
+    },
+    {
+      "name": "Red Checked Casual Shirt",
+      "brand": "Levi's",
+      "category": "Men's Clothing",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHYhZTr2rnoVtP4FUJBTEj53cB4-mjmPDttEdLqj-VfQ&s=10",
+      "description": "around ₹1,599 online, with similar options available across fits and sizes.",
+      "price": 1599,
+      "color": "Red",
+      "size": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "Cotton",
+      "stock": 10,
+      "rating": 3.9,
+      "highlight": "",
+      "id": "D74SwU4EwuY"
+    },
+    {
+      "name": "Beige Casual Chinos",
+      "brand": "Allen Solly",
+      "category": "Men's Clothing",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiUnjAvf_Ct7RHQ9YhlYtr3g3-XNXNgHZktzqxHsBthc5YzuvqnxRgPDs&s",
+      "description": "You can find beige casual trousers and chinos from Allen Solly around ₹1,799 across online retailers in India:",
+      "price": 1599,
+      "color": "Beige",
+      "size": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "material": "cotton",
+      "stock": 25,
+      "rating": 4.5,
+      "highlight": "",
+      "id": "KFYMKll4B9w"
+    },
+    {
+      "name": "Classic Black Wallet",
+      "brand": "Tommy Hilfiger",
+      "category": "Accessories",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6AD7EyfrRvXa35B1I_HUonr-migKLUC3vq4NkSMcKig&s",
+      "description": "Black Tommy Hilfiger wallets around ₹1,299 in India typically feature leather construction rather than faux leather, ",
+      "price": 1299,
+      "color": "Black",
+      "size": [
+        "one size"
+      ],
+      "material": "Faux Leather",
+      "stock": 20,
+      "rating": 3.9,
+      "highlight": "",
+      "id": "j44mlSOtcPQ"
+    },
+    {
+      "name": "Classic Black Analog Watch",
+      "brand": "Fastrack",
+      "category": "Accessories",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPDGESzP6Hi7HE_Hbju47fLNA8Vv2R8B_RxFzy_gNog&s=10",
+      "description": "Fastrack Metallica Quartz Analog Black Dial Black Stainless Steel Strap Watch for Guys - 3273NM01",
+      "price": 2499,
+      "color": "Black",
+      "size": [
+        "One Size"
+      ],
+      "material": "Stainless Steel",
+      "stock": 30,
+      "rating": 4.9,
+      "highlight": "",
+      "id": "KLBB0GvGGWE"
+    },
+    {
+      "name": "Black Frame Sunglasses",
+      "brand": "Ray-Ban",
+      "category": "Accessories",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFwdd11ASG0JToZUwklsanWXNQ0NovXaGUFUA0CfjfJA&s=10",
+      "description": "Authentic Ray-Ban black-frame sunglasses typically start around ₹6,390 on the Ray-Ban India Official Store and generally range from ₹9,600 to ₹14,790+ across retail listings",
+      "price": 1999,
+      "color": "black",
+      "size": [
+        "one size"
+      ],
+      "material": "Plastic",
+      "stock": 30,
+      "rating": 4.4,
+      "highlight": "",
+      "id": "XtVPrn3-p3A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
